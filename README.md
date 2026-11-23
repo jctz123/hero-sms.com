@@ -8,7 +8,8 @@
 - 优惠码：`clashsub`
 - 优惠说明：直升2级会员，享15%消费折扣！
 
-> 公告： [https://hero-sms.com](https://hero-sms.com/?ref=738474) 迁移至 [https://hero-sms.io](https://hero-sms.io/?ref=738474)
+**HeroSMS最新公告**
+> 已从网址 [https://hero-sms.com](https://hero-sms.com/?ref=738474) 迁移至 [https://hero-sms.io](https://hero-sms.io/?ref=738474)
 
 <img width="1325" height="692" alt="HeroSMS在线接码平台" src="https://github.com/user-attachments/assets/c082a48f-fb61-4f33-8731-9a04a6acc335" />
 
