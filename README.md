@@ -9,8 +9,9 @@
 - 优惠说明：直升2级会员，享15%消费折扣！
 - 截止时间：长期有效
 
-**HeroSMS专最新公告**
+**HeroSMS最新公告**
 > 12月5日前，租用24小时号码立享75折优惠。享受全天有保障的号码使用权，只比普通激活贵一点点！
+
 
 <img width="1325" height="692" alt="HeroSMS在线接码平台" src="https://github.com/user-attachments/assets/c082a48f-fb61-4f33-8731-9a04a6acc335" />
 
